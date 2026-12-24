@@ -1,0 +1,65 @@
+{
+  "name": "dsh-workspace-pastel-colors",
+  "version": "1.3.0",
+  "private": true,
+  "description": "Eight named pastel colors for workspace rows and sessions, with editable names instead of HEX labels, two fill styles (adaptive to theme by default, or exact colors), and rounded outer group corners.",
+  "type": "module",
+  "icon": "./icon.svg",
+  "license": "MIT",
+  "homepage": "https://github.com/alexeybratilov-hub/dsh-workspace-colors#readme",
+  "bugs": {
+    "url": "https://github.com/alexeybratilov-hub/dsh-workspace-colors/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alexeybratilov-hub/dsh-workspace-colors.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "scripts",
+    "tests",
+    "cordis.patch.yml",
+    "locale",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "icon.svg"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dependencies": {
+    "@deepseek-ai/schemastery": "~3.20.1"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/core.test.mjs tests/client-smoke.test.mjs",
+    "check": "node --check index.js && node --check client.js && node --test tests/core.test.mjs tests/client-smoke.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-workspace-controller",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-workspace",
+        "@deepseek-ai/dsh-client-ui-settings",
+        "@deepseek-ai/dsh-client-ui-context-menu",
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
+    }
+  }
+}

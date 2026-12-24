@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace colors",
+    "description": "Colors workspaces with eight distinct pastel colors that have clear names. A workspace header and all its sessions share one color, with a selectable fill style: Adaptive to theme (default, as before: 24% color in light mode and 14% in dark mode, with theme-coloured text and selected-session marker) or Exact colors (opaque palette color without theme mixing, with contrasting black or white text). The group's outer corners use DSH's native radius. The workspace \"…\" → \"Color\" menu and Settings → Workspace colors label every swatch with an editable name (Pink, Peach, …) instead of HEX. Adjacent workspaces never share a color, and conflicts or deletions are reconciled automatically. Palette, assignments, and fill mode are saved in the plugin configuration."
+  }
+}
